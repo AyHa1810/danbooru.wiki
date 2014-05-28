@@ -2,7 +2,9 @@ You can download a somewhat old version of the current PostgreSQL database with 
 
 http://sonohara.donmai.us/dump/danbooru.sanitized.dump.aa
 http://sonohara.donmai.us/dump/danbooru.sanitized.dump.ab
+
 ...
+
 http://sonohara.donmai.us/dump/danbooru.sanitized.dump.ay
 
 These files need to be concatenated together and the resulting file can be loaded into a database using pg_restore. The MD5 sums of the various files are:
