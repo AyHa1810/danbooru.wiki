@@ -6,6 +6,11 @@
     - [Setup Danbooru instance](#15-setup-danbooru-instance)
     - [Run the Danbooru server](#16-run-the-danbooru-server)
 2. [Troubleshooting](#2-troubleshooting)
+3. [Additional hints](#3-additional-hints)
+    - [SSH session](#31-ssh-session)
+    - [SCP session](#32-scp-session)
+    - [Delayed jobs](#33-delayed-jobs)
+    - [Signing commits](#34-signing-commits)
 
 This guide is particularly geared for running Danbooru as a local instance for testing and development.
 
@@ -161,4 +166,80 @@ cp /var/www/danbooru2/shared/config/* ~/danbooru/config
 This error also occurs after running the database create/migrate command. This can be fixed by running the following command.
 ```
 yarn install --check-files
+```
+
+## 3 Additional hints
+
+### 3.1 SSH session
+
+Connecting to the VM over SSH holds several advantages to using the console window on the virtual machine. First, coping and pasting into and out of the console window is much easier. Second, the program output can be logged, which allows for any useful information or errors to be captured.
+
+First, download an SSH application.
+
+- **Widows:** https://www.putty.org/
+
+#### 3.1.1 Putty
+
+Open the Putty application. Go to **Session** in the sidebar.
+
+- **Host IP address:** This is the same address as noted in the [Danbooru server](#16-run-the-danbooru-server) installation.
+- **Saved sessions:** The name of the saved session.
+
+To log the program output, go to **Session** >> **Logging** in the sidebar.
+
+- **Session logging:** Printable output
+- **Log file name:** Full path to the log file
+    - The browse button can be used for this, even if the file doesn't currently exist.
+- **What to do if the log file already exists:** Always append to the end of it.
+
+Then go back to **Session** in the sidebar and click the save button. Now the same settings can be loaded whenever a new Putty window is opened by clicking the session name and then clicking the load button.
+
+Finally, to connect to the virtual machine, click the open button. There will be a prompt to add a new key the first time connecting to the virtual machine. Click to accept, and then a console window will open. The login is the same as the virtual machine.
+
+### 3.2 SCP session
+
+Connecting to the VM over SCP allows an easy transfer of files to and from the server. This can allow for easier editing of files using a preferred program on the host machine.
+
+- **Windows:** https://winscp.net/eng/download.php
+
+#### 3.2.1 WinSCP
+
+Open the WinSCP application. Click "New Site" in the sidebar.
+
+- **Host name:** This is the same address as noted in the [Danbooru server](#16-run-the-danbooru-server) installation.
+- **User name:** danbooru
+
+Then click the save button. The "Site name" is what the settings profile will be called in the sidebar. Once completed, ensure the settings profile is selected in the profile, then click the login button. The login is the same as the virtual machine.
+
+### 3.3 Delayed jobs
+
+The server generates delayed jobs after some system or user actions, however they won't get processed by the main server thread. To process these, another thread needs to be started.
+
+First, navigate and log into another TTY console using **Alt+Ctrl** + the F1-F6 function keys (F1 is the original console). Then, start the delayed job worker.
+```
+bundle exec script/delayed_job run
+```
+
+### 3.4 Signing commits
+
+To further verify your user identify when creating a pull request, the commits can be signed with a unique key.
+
+1. Generate a new GPG key.
+
+    https://help.github.com/en/github/authenticating-to-github/generating-a-new-gpg-key
+
+    `gpg` should already be installed, so steps 1 and 2 can be skipped.
+
+2. Add the new GPG key to your GitHub account.
+
+    https://help.github.com/en/github/authenticating-to-github/adding-a-new-gpg-key-to-your-github-account
+
+3. Tell the `git` program about the GPG key.
+
+    https://help.github.com/en/github/authenticating-to-github/telling-git-about-your-signing-key
+
+4. Export the environment settings
+
+```
+export GPG_TTY=$(tty)
 ```
