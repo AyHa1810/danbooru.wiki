@@ -1,4 +1,4 @@
-## **Note: this wiki is severely outdated. Use [this guide](https://github.com/danbooru/danbooru/wiki/Ubuntu-Installation-Help-Guide) instead, which is easily adaptable to other distributions including Debian.**
+## **Note: this guide is severely outdated. Use [this guide](https://github.com/danbooru/danbooru/wiki/Ubuntu-Installation-Help-Guide) instead, which is easily adaptable to other distributions including Debian.**
 
 
 
