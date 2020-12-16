@@ -1,3 +1,14 @@
+## **Note: this wiki is severely outdated. Use [this guide](https://github.com/danbooru/danbooru/wiki/Ubuntu-Installation-Help-Guide) instead, which is easily adaptable to other distributions including Debian.**
+
+
+
+
+
+
+
+***
+
+
 This is an alternate guide to the [INSTALL.debian] [INSTALL.debian] script. Use the latest official release whenever possible. In case that didn't work well for you, then this walkthrough might help. Most of the steps here are taken from there. *This is still largely under construction; to be modified or scrapped later*
 
 Differences between this guide and [INSTALL.debian] [INSTALL.debian]:
