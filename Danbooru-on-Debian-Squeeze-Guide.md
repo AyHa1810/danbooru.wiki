@@ -1,1 +1,0 @@
-See [this guide](https://github.com/danbooru/danbooru/wiki/Ubuntu-Installation-Help-Guide) instead.
