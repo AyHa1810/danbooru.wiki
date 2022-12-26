@@ -2,7 +2,7 @@ This guide explains how to install Danbooru manually, without using Docker. Manu
 
 The canonical installation process is listed in the [Dockerfile](https://raw.githubusercontent.com/danbooru/danbooru/master/config/docker/Dockerfile.danbooru) and in [config/docker/build-base-image.sh](https://raw.githubusercontent.com/danbooru/danbooru/master/config/docker/build-base-image.sh). This guide is adapted from those scripts. When in doubt, refer to those scripts.
 
-## Prerequisites
+# Prerequisites
 
 You will need a Linux machine and some Linux familiarity. If you don't have a Linux machine, you can follow the [virtual machine installation guide](https://github.com/danbooru/danbooru/wiki/Virtual-Machine-Installation-Guide) to install Ubuntu in a virtual machine.
 
@@ -10,7 +10,7 @@ This guide has been tested on Ubuntu 22.10. Other distros will work, but you wil
 
 Danbooru requires 1GB of RAM to run. For best performance, you should use a SSD for the database and thumbnail images.
 
-## Dependencies
+# Dependencies
 
 Danbooru has the following OS-level dependencies:
 
