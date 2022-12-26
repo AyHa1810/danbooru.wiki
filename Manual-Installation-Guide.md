@@ -6,7 +6,7 @@ The canonical installation process is listed in the [Dockerfile](https://raw.git
 
 ## Prerequisites
 
-You will need a Linux machine and some Linux familiarity. If you don't have a Linux machine, you can [install Ubuntu on a virtual machine](https://ubuntu.com/tutorials/how-to-run-ubuntu-desktop-on-a-virtual-machine-using-virtualbox#1-overview). Help with this is outside the scope of this guide.
+You will need a Linux machine and some Linux familiarity. If you don't have a Linux machine, you can [install Ubuntu in a virtual machine](https://github.com/danbooru/danbooru/wiki/Virtual-Machine-Installation-Guide).
 
 This guide has been tested on Ubuntu 22.10. Other distros will work, but you will have to adapt it for your distro's package manager.
 
