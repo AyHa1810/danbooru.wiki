@@ -1,4 +1,4 @@
-This guide explains how to set up a virtual machine to run Danbooru on Windows. After setting up the virtual machine, you can proceed to the [Manual Installation](https://github.com/danbooru/danbooru/wiki/Manual-Installation) guide.
+This guide explains how to set up a virtual machine to run Danbooru on Windows. After setting up the virtual machine, you can proceed to the [Manual Installation Guide](https://github.com/danbooru/danbooru/wiki/Manual-Installation-Guide).
 
 # Install VirtualBox
 
@@ -28,7 +28,7 @@ Start the VM and follow the various prompts to install Ubuntu.
 * SSH Setup: Set to install an OpenSSH server.
 * Extra options page: Select nothing.
 
-Once complete, reboot the server and follow the [Manual Installation](https://github.com/danbooru/danbooru/wiki/Manual-Installation) guide.
+Once complete, reboot the server and follow the [Manual Installation Guide](https://github.com/danbooru/danbooru/wiki/Manual-Installation-Guide).
 
 # Additional hints
 
