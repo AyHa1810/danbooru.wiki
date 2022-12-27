@@ -149,9 +149,9 @@ make -j
 sudo make install
 
 exiftool -ver
-perl -e 'require Compress::Zlib' || exit 1
-perl -e 'require Archive::Zip' || exit 1
-perl -e 'require Digest::MD5' || exit 1
+perl -e 'require Compress::Zlib' # Double check that Perl dependencies are installed; these will return an error if not.
+perl -e 'require Archive::Zip'
+perl -e 'require Digest::MD5'
 
 ```
 
