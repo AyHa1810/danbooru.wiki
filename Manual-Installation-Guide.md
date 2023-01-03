@@ -58,7 +58,7 @@ See the [asdf documentation](https://asdf-vm.com/guide/getting-started.html#_1-i
 [Ruby](https://www.ruby-lang.org/en/) is the language Danbooru is written in.
 
 ```
-asdf add plugin ruby
+asdf plugin add ruby
 RUBY_BUILD_OPTS="--verbose" RUBY_CONFIGURE_OPTS="--disable-install-doc" asdf install ruby 3.1.2
 asdf global ruby 3.1.2
 
